@@ -5670,7 +5670,7 @@ export interface WorkerScopeParams {
   birth: number
   secret: string
 }
-/** The adopted execution plus what this owner supports: ``dispatch_receipts`` means an occupied-ID ``delegation.dispatch`` refusal is recorded as a replayable receipt (``refusal_receipt``). */
+/** The adopted execution plus what this owner supports: ``dispatch_receipts`` means an occupied-ID ``delegation.dispatch`` refusal is recorded as a replayable receipt (``refusal_receipt``); ``compaction_prompt`` means ``compression.archive`` accepts ``system_prompt`` and commits it with the transcript. An owner predating either omits it. */
 export interface WorkerAdoption {
   execution_id: string
   session_id: string
@@ -5680,6 +5680,7 @@ export interface WorkerAdoption {
   status: string
   last_sequence: number
   dispatch_receipts: boolean
+  compaction_prompt?: boolean
   [key: string]: unknown
 }
 export interface WorkerPersistParams {
