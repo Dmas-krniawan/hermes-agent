@@ -41,7 +41,7 @@ Use any model you want — [Nous Portal](https://portal.nousresearch.com), OpenR
 
 </details>
 
-## Quick Install
+## Quick Install.
 
 <table dir="ltr">
 <tr>
