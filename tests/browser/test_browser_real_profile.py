@@ -1042,7 +1042,8 @@ class TestReviewRound3:
             key=rp.real_profile_key(), pid=os.getpid(), start_time=None,
             cdp_url="ws://127.0.0.1:9251/devtools/browser/rp", http_url="http://127.0.0.1:9251",
             user_data_dir=str(tmp_path), owned=False, ephemeral=False, home_key="h")
-        rp._running[rp.real_profile_key()] = ((None, None), ("chrome", "Default"))
+        rp._running[rp.real_profile_key()] = rp.ServedProfile(
+            "ws://127.0.0.1:9251/devtools/browser/rp", (None, None), ("chrome", "Default"))
         with patch.object(bs_cloud, "use_real_profile", return_value=True), \
              patch.object(browser_lightpanda, "using_lightpanda_engine", return_value=False), \
              patch("hermes_cli.browser_connect.detect_default_chromium", return_value="chrome"), \
