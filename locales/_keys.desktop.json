@@ -6361,6 +6361,7 @@
     "settings.toolsets.browserRealProfile.picker.failedLoad",
     "settings.toolsets.browserRealProfile.picker.lastUsed",
     "settings.toolsets.browserRealProfile.picker.lastUsedNamed",
+    "settings.toolsets.browserRealProfile.picker.noAccess",
     "settings.toolsets.browserRealProfile.picker.noProfile",
     "settings.toolsets.browserRealProfile.picker.notInstalled",
     "settings.toolsets.browserRealProfile.picker.profileDescription",
